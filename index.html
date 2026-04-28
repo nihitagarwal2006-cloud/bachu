@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bachuuuu ❤️ Your Man</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      overflow-x: hidden;
+      background: linear-gradient(-45deg, #ff4d6d, #ff8fab, #ffc2d1, #ffe5ec);
+      background-size: 400% 400%;
+      animation: gradientBG 12s ease infinite;
+    }
+
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    .heart {
+      position: fixed;
+      color: rgba(255,255,255,0.7);
+      animation: floatUp 10s linear infinite;
+      z-index: 0;
+    }
+
+    @keyframes floatUp {
+      0% {transform: translateY(100vh) scale(0.5); opacity: 0;}
+      50% {opacity: 1;}
+      100% {transform: translateY(-10vh) scale(1.5); opacity: 0;}
+    }
+
+    .glass {
+      backdrop-filter: blur(14px);
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.25);
+    }
+
+    .no-btn {
+      position: absolute;
+      transition: all 0.3s ease;
+    }
+  </style>
+</head>
+<body class="text-white">
+
+  <!-- Floating Hearts -->
+  <script>
+    for(let i=0; i<25; i++){
+      let heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.innerHTML = '❤';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.fontSize = (Math.random() * 25 + 15) + 'px';
+      heart.style.animationDuration = (Math.random() * 5 + 5) + 's';
+      document.body.appendChild(heart);
+    }
+  </script>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex flex-col justify-center items-center text-center px-6 relative z-10">
+    <h1 class="text-6xl md:text-8xl font-extrabold drop-shadow-2xl animate-pulse">
+      Bachuuuuuu ❤️
+    </h1>
+    <p class="text-2xl md:text-4xl mt-4 font-semibold">From Your Man</p>
+    <p class="max-w-4xl mt-8 text-lg md:text-2xl glass rounded-3xl p-8 leading-relaxed shadow-2xl">
+      I really reallyyy reallyy loveee youuu meraa bachaaaaa ❤️<br><br>
+      Me sachi mein tere bina nahi reh paungaaa...<br>
+      I wanna do everything with youuu sab kuch... matlab sab kuchhh... even wo 😏<br><br>
+      Me pagal ho chuka hu aapke pyaar me babyyy...<br>
+      I wanna be with you forever and ever ♾️
+    </p>
+
+    <div class="mt-8 text-2xl font-bold">
+      Together Since: 23 December 2025 💕
+    </div>
+
+    <!-- Real Love Timer -->
+    <div class="mt-8 glass rounded-3xl px-8 py-6 shadow-2xl">
+      <h2 class="text-3xl font-bold mb-4">Our Love Timer ⏳❤️</h2>
+      <p id="loveTimer" class="text-xl md:text-2xl font-semibold"></p>
+    </div>
+  </section>
+
+  <!-- Photo Gallery -->
+  <section class="py-20 px-6 relative z-10">
+    <h2 class="text-5xl font-bold text-center mb-12">Our Beautiful Memories 📸</h2>
+    <div class="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+      <img src="YOUR_IMAGE_1.jpg" class="rounded-3xl shadow-2xl hover:scale-105 transition duration-500">
+      <img src="YOUR_IMAGE_2.jpg" class="rounded-3xl shadow-2xl hover:scale-105 transition duration-500">
+      <img src="YOUR_IMAGE_3.jpg" class="rounded-3xl shadow-2xl hover:scale-105 transition duration-500">
+      <img src="YOUR_IMAGE_4.jpg" class="rounded-3xl shadow-2xl hover:scale-105 transition duration-500">
+      <img src="YOUR_IMAGE_5.jpg" class="rounded-3xl shadow-2xl hover:scale-105 transition duration-500">
+      <img src="YOUR_IMAGE_6.jpg" class="rounded-3xl shadow-2xl hover:scale-105 transition duration-500">
+    </div>
+  </section>
+
+  <!-- Reasons Why I Love You -->
+  <section class="py-24 px-6 text-center relative z-10">
+    <div class="max-w-5xl mx-auto glass rounded-3xl p-12 shadow-2xl">
+      <h2 class="text-5xl font-bold mb-8">Reasons Why I Love You ❤️</h2>
+      <button onclick="generateReason()"
+        class="bg-white text-pink-600 px-10 py-4 rounded-full text-2xl font-bold shadow-2xl hover:scale-110 transition">
+        Click Here Baby 😘
+      </button>
+      <p id="loveReason" class="text-2xl mt-8 font-semibold"></p>
+    </div>
+  </section>
+
+  <!-- Love Letter -->
+  <section class="py-24 px-6 text-center relative z-10">
+    <div class="max-w-5xl mx-auto glass rounded-3xl p-12 shadow-2xl">
+      <h2 class="text-5xl font-bold mb-8">A Letter For You 💌</h2>
+      <p class="text-xl leading-loose">
+        You are my safe place, my cutest addiction, my happiness, my peace, my chaos, my everything... ❤️<br><br>
+        Every smile of yours makes my entire day brighter.<br>
+        Every hug feels like home.<br>
+        Every kiss feels magical.<br><br>
+        I don't just want you right now...<br>
+        I want you in every tomorrow. 🌍
+      </p>
+    </div>
+  </section>
+
+  <!-- Future With You -->
+  <section class="py-24 px-6 text-center relative z-10">
+    <div class="max-w-6xl mx-auto glass rounded-3xl p-12 shadow-2xl">
+      <h2 class="text-5xl font-bold mb-12">My Future With You 🌍❤️</h2>
+      <div class="grid md:grid-cols-2 gap-8 text-xl">
+        <div class="glass rounded-3xl p-6">🌙 Late night drives with you</div>
+        <div class="glass rounded-3xl p-6">✈️ Traveling the world together</div>
+        <div class="glass rounded-3xl p-6">💍 Marrying you</div>
+        <div class="glass rounded-3xl p-6">🏡 Building our dream home</div>
+        <div class="glass rounded-3xl p-6">👶 Cute future babies maybe 😏</div>
+        <div class="glass rounded-3xl p-6">👴👵 Growing old together forever</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Background Music -->
+  <audio id="loveSong" loop>
+    <source src="love-song.mp3" type="audio/mpeg">
+  </audio>
+
+
+  <!-- Proposal Section -->
+  <section class="min-h-screen flex flex-col justify-center items-center text-center px-6 relative z-10">
+    <h2 class="text-6xl md:text-8xl font-extrabold mb-10 drop-shadow-2xl">
+      Will You Be MINE Forever? 💍
+    </h2>
+
+    <div class="relative flex gap-8">
+      <button onclick="yesClicked()"
+        class="bg-green-500 hover:bg-green-600 px-12 py-5 rounded-full text-3xl font-bold shadow-2xl hover:scale-110 transition">
+        YES ❤️
+      </button>
+
+      <button id="noBtn"
+        class="bg-red-500 px-12 py-5 rounded-full text-3xl font-bold shadow-2xl no-btn">
+        NO 😢
+      </button>
+    </div>
+
+    <p id="response" class="mt-12 text-4xl font-bold"></p>
+  </section>
+
+  <script>
+    // LOVE TIMER
+    function updateLoveTimer() {
+      const startDate = new Date("December 23, 2025 00:00:00").getTime();
+      const now = new Date().getTime();
+      const distance = now - startDate;
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((distance / (1000 * 60)) % 60);
+      const seconds = Math.floor((distance / 1000) % 60);
+
+      document.getElementById("loveTimer").innerHTML =
+        `${days} Days ${hours} Hours ${minutes} Minutes ${seconds} Seconds ❤️`;
+    }
+    setInterval(updateLoveTimer, 1000);
+
+    // LOVE REASONS
+    const reasons = [
+      "Because your smile fixes my worst days ❤️",
+      "Because you are my peace in chaos 🥹",
+      "Because even your anger is cute 😘",
+      "Because life feels perfect with you 💕",
+      "Because I see my forever in your eyes ♾️",
+      "Because loving you is the easiest thing ever ❤️",
+      "Because you are my safe place 🌍"
+    ];
+
+    function generateReason() {
+      const randomReason = reasons[Math.floor(Math.random() * reasons.length)];
+      document.getElementById("loveReason").innerHTML = randomReason;
+    }
+
+    // NO BUTTON
+    const noBtn = document.getElementById("noBtn");
+    const loveSong = document.getElementById("loveSong");
+
+    noBtn.addEventListener("mouseover", () => {
+      noBtn.style.top = Math.random() * 300 - 150 + "px";
+      noBtn.style.left = Math.random() * 300 - 150 + "px";
+    });
+
+    // YES BUTTON
+    function yesClicked() {
+      loveSong.play();
+
+      document.body.innerHTML = `
+        <div style="
+          min-height:100vh;
+          display:flex;
+          flex-direction:column;
+          justify-content:center;
+          align-items:center;
+          text-align:center;
+          background:linear-gradient(135deg,#ff4d6d,#ff8fab,#ffc2d1);
+          color:white;
+          font-family:Poppins,sans-serif;
+          padding:20px;
+        ">
+          <h1 style="font-size:4rem; animation:pulse 1s infinite;">
+            YAYYYYYY ❤️❤️❤️
+          </h1>
+          <p style="font-size:2rem; max-width:900px; line-height:1.8;">
+            Me + You = Forever & Ever ♾️💍<br><br>
+            Your Man is the happiest person alive now 🥹❤️<br>
+            Thank you for choosing me, loving me, and being MY forever...
+          </p>
+          <h2 style="margin-top:30px; font-size:3rem;">
+            I LOVE YOU BACHUUUUUU ❤️
+          </h2>
+        </div>
+      `;
+
+      document.body.appendChild(loveSong);
+      loveSong.play();
+
+      for(let i=0; i<60; i++){
+        let heart = document.createElement("div");
+        heart.innerHTML = "❤️";
+        heart.style.position = "fixed";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.top = Math.random() * 100 + "vh";
+        heart.style.fontSize = (Math.random() * 30 + 20) + "px";
+        heart.style.animation = "floatUp 4s linear forwards";
+        document.body.appendChild(heart);
+      }
+    }
+  </script>
+
+  <!-- Footer -->
+  <footer class="py-10 text-center text-xl relative z-10">
+    Made with endless love by Your Man ❤️
+  </footer>
+
+</body>
+</html>
